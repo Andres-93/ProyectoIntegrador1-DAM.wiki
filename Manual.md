@@ -11,7 +11,7 @@ Usted podrá acceder mediante la barra de menú a las distintas opciones de modi
 Deberá introducir si desea entrar como alumno o como profesor.
 ### Si entra como alumno
 Solo podrá realizar consultas, no podrá realizar modificaciones.
-### Si entra como alumno
+### Si entra como profesor
 Podrá realizar modificaciones, eliminar y agregar los distintos campos (ciclo, proyecto y alumno)
 
 ***

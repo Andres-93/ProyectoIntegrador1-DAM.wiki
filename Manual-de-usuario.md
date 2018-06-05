@@ -25,3 +25,13 @@ Si se posiciona encima se abrirá un menú desplegable el cual solo le permitir�
 
 Clicando sobre la opción _Consulta_ le aparecerá una ventana que le proporcionará el listado de alumnos:
 ![listaAlumno](https://user-images.githubusercontent.com/35759827/40986260-126d9688-68e6-11e8-85f1-dcc8b5d9b287.png)
+
+Si clica en _Cancelar_ volverá a la página de acceso como alumno.
+![Cancelar](https://user-images.githubusercontent.com/35759827/40987530-03f9ee14-68e9-11e8-98d1-524bd358e9cc.png)
+
+### Proyectos
+Si se posiciona encima de _Proyectos_ se abrirá un menú desplegable el cual solo le permitirá la consulta de los alumnos del programa:
+![proyectos](https://user-images.githubusercontent.com/35759827/40990097-05e7eabc-68f0-11e8-8cf7-cbddae44722a.png)
+
+Nos aparecerá esta ventana al pulsar sobre el botón _Consultar_ Proyectos:
+

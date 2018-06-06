@@ -69,5 +69,5 @@ Nos aparecerá esta ventana al pulsar sobre el botón _Consultar_ Ciclos:
 Para salir y volver a la página de acceso alumno daremos a _Cancelar_ ![cancelar](https://user-images.githubusercontent.com/35759827/40987530-03f9ee14-68e9-11e8-98d1-524bd358e9cc.png)
 
 
-###Registrar
+### Registrar
 Usted no podrá registrarse si accede como alumno.

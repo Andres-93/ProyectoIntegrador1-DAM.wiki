@@ -3,4 +3,5 @@
 ![](https://user-images.githubusercontent.com/35759827/40495281-292b67ce-5f77-11e8-81d4-13999adb75a9.png)
 
 A continuación le ofrecemos un manual para nuestra aplicación que podrá consultar en:
-[MANUAL DE MIRMIDON´S PROJECT](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual)
+
+[Manual MIRMIDO´S PROJECT](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual-de-usuario)

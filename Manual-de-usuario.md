@@ -9,4 +9,4 @@ Usted debe elegir entre las opciones del menú principal:Entrar como _alumno_ o 
 ***
 
 ## En caso de acceder como alumno:
-
+[Manual ALUMNO](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual-de-usuario:ALUMNO)

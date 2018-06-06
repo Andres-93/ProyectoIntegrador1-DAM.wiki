@@ -33,7 +33,7 @@ Si clica en _Cancelar_ volverá a la página de acceso como alumno.
 
 
 ### Proyectos
-Si se posiciona encima de _Proyectos_ se abrirá un menú desplegable el cual solo le permitirá la consulta de los alumnos del programa:
+Si se posiciona encima de _Proyectos_ se abrirá un menú desplegable el cual solo le permitirá la consulta de los proyectos del programa:
 ![proyectos](https://user-images.githubusercontent.com/35759827/40990097-05e7eabc-68f0-11e8-8cf7-cbddae44722a.png)
 
 Nos aparecerá esta ventana al pulsar sobre el botón _Consultar_ Proyectos:
@@ -56,3 +56,18 @@ Clicando sobre un alumno podemos mostrar sus detalles pulsando en _Detalles_
 ![detalles](https://user-images.githubusercontent.com/35759827/40991440-167ad8f4-68f4-11e8-82a3-c229ca04c10d.png)
 
 Para salir y volver a la página de acceso alumno daremos a _Cancelar_ ![cancelar](https://user-images.githubusercontent.com/35759827/40987530-03f9ee14-68e9-11e8-98d1-524bd358e9cc.png)
+
+### Ciclos 
+Si se posiciona encima de _Ciclos_ se abrirá un menú desplegable el cual solo le permitirá la consulta de los ciclos del programa:
+
+![ciclos](https://user-images.githubusercontent.com/35759827/41031906-302f98dc-6982-11e8-843c-10cc299ef72c.png)
+
+Nos aparecerá esta ventana al pulsar sobre el botón _Consultar_ Ciclos:
+
+![cicloos](https://user-images.githubusercontent.com/35759827/41035475-152b0e26-698d-11e8-8d67-28629a6d8204.png)
+
+Para salir y volver a la página de acceso alumno daremos a _Cancelar_ ![cancelar](https://user-images.githubusercontent.com/35759827/40987530-03f9ee14-68e9-11e8-98d1-524bd358e9cc.png)
+
+
+###Registrar
+Usted no podrá registrarse si accede como alumno.

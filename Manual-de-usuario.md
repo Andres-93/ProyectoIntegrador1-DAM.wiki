@@ -71,3 +71,9 @@ Para salir y volver a la página de acceso alumno daremos a _Cancelar_ ![cancela
 
 ### Registrar
 Usted no podrá registrarse si accede como alumno.
+
+### Botones de Logout y apagado
+
+Con el botón de _Logout_ cerramos sesión y volvemos a la venta principal. ![logout](https://user-images.githubusercontent.com/35759827/41035841-41227f90-698e-11e8-801c-f1fa5c233357.png)
+
+Con el botón _Apagado_ puede cerrar la aplicación.![off](https://user-images.githubusercontent.com/35759827/41036049-f441ec78-698e-11e8-8559-d5eab7a9ca87.png)

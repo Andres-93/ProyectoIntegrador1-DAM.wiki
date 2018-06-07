@@ -5,5 +5,7 @@
 A continuación le ofrecemos un manual para nuestra aplicación que podrá consultar en:
 
 [Manual MIRMIDO´S PROJECT](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual-de-usuario)
+* [Manual ALUMNO](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual-de-usuario:ALUMNO)
+* [Manual PROFESORADO](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Manual-de-usuario:PROFESOR)
 
 [Preguntas Frecuentes](https://github.com/Andres-93/ProyectoIntegrador1-DAM/wiki/Preguntas-Frecuentes)
